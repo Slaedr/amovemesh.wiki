@@ -3,7 +3,6 @@ Welcome to the AMoCurve wiki!
 Things to do
 ------------
 The following are relateively smaller things to do.
-- Create a wiki
 - Write 3D hybrid mesh class
 - Remove old classes such as UTriMeshCurved etc
 - Test the 3D Delaunay triangulation more extensively
