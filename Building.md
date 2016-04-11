@@ -1,7 +1,7 @@
 Refer to README.md in the top level source directory for general building instructions. This file is for some caveats.
 
-Building with PastiX support throught Eigen3
-============================================
+Building with PastiX support through Eigen3
+-------------------------------------------
 If using a different version of Eigen3 than the one in the source tree here, keep in mind that you may need to comment out two function definitions in {EIGEN_DIR}/Eigen/src/PaStiXSupport/PaStiXSupport.h.
 They are
 
